@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ config('localization.html_locales.' . app()->getLocale(), app()->getLocale()) }}">
 
 <head>
 
@@ -14,6 +14,7 @@
     <meta property="og:title" content="{{ $data['meta_title'] }}">
     <meta property="og:description" content="{{ $data['meta_description'] }}">
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="{{ config('localization.og_locales.' . app()->getLocale(), 'en_IN') }}">
     <meta property="og:url" content="{{ url()->current() }}">
     <meta property="og:image" content="{{ asset('assets/img/logo.png') }}">
     <meta property="og:image:secure_url" content="{{ asset('assets/img/logo.png') }}">

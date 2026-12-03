@@ -36,31 +36,27 @@
             <div class="hero-content">
                 <!-- Eyebrow Subtitle -->
                 <div class="hero-tagline">
-                    <span class="tag-word">PURE</span>
+                    <span class="tag-word">{{ __('front/home.hero_tag_pure') }}</span>
                     <span class="hero-dot" aria-hidden="true">•</span>
-                    <span class="tag-word">NATURAL</span>
+                    <span class="tag-word">{{ __('front/home.hero_tag_natural') }}</span>
                     <span class="hero-dot" aria-hidden="true">•</span>
-                    <span class="tag-word">TRADITIONAL</span>
+                    <span class="tag-word">{{ __('front/home.hero_tag_traditional') }}</span>
                 </div>
 
                 <!-- Main Heading -->
                 <h1 class="hero-heading">
-                    Goodness from<br>
-                    Our Gir Cows<br>
-                    to Your Family
+                    {!! __('front/home.hero_heading') !!}
                 </h1>
 
                 <!-- Subtitle / Description -->
                 <p class="hero-subheading">
-                    Traditional dairy and farm products<br>
-                    for a healthier, happier and more<br>
-                    natural tomorrow.
+                    {!! __('front/home.hero_subheading') !!}
                 </p>
 
                 <!-- CTA Action -->
                 <div class="hero-cta-wrapper">
                     <a href="#products" class="hero-cta-btn" id="exploreProductsBtn">
-                        <span class="btn-text">Explore Our Products</span>
+                        <span class="btn-text">{{ __('front/home.hero_cta') }}</span>
                         <span class="btn-arrow" aria-hidden="true">
                             <svg width="20" height="14" viewBox="0 0 20 14" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M1 7H18M18 7L12.5 1.5M18 7L12.5 12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -82,42 +78,42 @@
                         <div class="feature-icon-badge">
                             <img src="{{ asset('assets/img/icon-100-natural-pure.png') }}" alt="100% Natural & Pure" class="feature-icon-img" width="64" height="64" loading="lazy">
                         </div>
-                        <span class="feature-title">100% Natural<br>&amp; Pure</span>
+                        <span class="feature-title">{!! __('front/home.feature_natural') !!}</span>
                     </div>
 
                     <div class="feature-card">
                         <div class="feature-icon-badge">
                             <img src="{{ asset('assets/img/icon-gir-cow-products.png') }}" alt="Gir Cow Products" class="feature-icon-img" width="64" height="64" loading="lazy">
                         </div>
-                        <span class="feature-title">Gir Cow<br>Products</span>
+                        <span class="feature-title">{!! __('front/home.feature_gir_cow') !!}</span>
                     </div>
 
                     <div class="feature-card">
                         <div class="feature-icon-badge">
                             <img src="{{ asset('assets/img/icon-chemical-free.png') }}" alt="Chemical Free" class="feature-icon-img" width="64" height="64" loading="lazy">
                         </div>
-                        <span class="feature-title">Chemical Free</span>
+                        <span class="feature-title">{{ __('front/home.feature_chemical_free') }}</span>
                     </div>
 
                     <div class="feature-card">
                         <div class="feature-icon-badge">
                             <img src="{{ asset('assets/img/icon-traditional-methods.png') }}" alt="Traditional Methods" class="feature-icon-img" width="64" height="64" loading="lazy">
                         </div>
-                        <span class="feature-title">Traditional<br>Methods</span>
+                        <span class="feature-title">{!! __('front/home.feature_traditional') !!}</span>
                     </div>
 
                     <div class="feature-card">
                         <div class="feature-icon-badge">
                             <img src="{{ asset('assets/img/icon-farm-fresh-quality.png') }}" alt="Farm Fresh Quality" class="feature-icon-img" width="64" height="64" loading="lazy">
                         </div>
-                        <span class="feature-title">Farm Fresh<br>Quality</span>
+                        <span class="feature-title">{!! __('front/home.feature_farm_fresh') !!}</span>
                     </div>
 
                     <div class="feature-card">
                         <div class="feature-icon-badge">
                             <img src="{{ asset('assets/img/icon-supports-sustainable-farming.png') }}" alt="Supports Sustainable Farming" class="feature-icon-img" width="64" height="64" loading="lazy">
                         </div>
-                        <span class="feature-title">Supports<br>Sustainable Farming</span>
+                        <span class="feature-title">{!! __('front/home.feature_sustainable') !!}</span>
                     </div>
                 </div>
 
@@ -127,42 +123,42 @@
                         <div class="feature-icon-badge">
                             <img src="{{ asset('assets/img/icon-100-natural-pure.png') }}" alt="100% Natural & Pure" class="feature-icon-img" width="64" height="64" loading="lazy">
                         </div>
-                        <span class="feature-title">100% Natural<br>&amp; Pure</span>
+                        <span class="feature-title">{!! __('front/home.feature_natural') !!}</span>
                     </div>
 
                     <div class="feature-card">
                         <div class="feature-icon-badge">
                             <img src="{{ asset('assets/img/icon-gir-cow-products.png') }}" alt="Gir Cow Products" class="feature-icon-img" width="64" height="64" loading="lazy">
                         </div>
-                        <span class="feature-title">Gir Cow<br>Products</span>
+                        <span class="feature-title">{!! __('front/home.feature_gir_cow') !!}</span>
                     </div>
 
                     <div class="feature-card">
                         <div class="feature-icon-badge">
                             <img src="{{ asset('assets/img/icon-chemical-free.png') }}" alt="Chemical Free" class="feature-icon-img" width="64" height="64" loading="lazy">
                         </div>
-                        <span class="feature-title">Chemical Free</span>
+                        <span class="feature-title">{{ __('front/home.feature_chemical_free') }}</span>
                     </div>
 
                     <div class="feature-card">
                         <div class="feature-icon-badge">
                             <img src="{{ asset('assets/img/icon-traditional-methods.png') }}" alt="Traditional Methods" class="feature-icon-img" width="64" height="64" loading="lazy">
                         </div>
-                        <span class="feature-title">Traditional<br>Methods</span>
+                        <span class="feature-title">{!! __('front/home.feature_traditional') !!}</span>
                     </div>
 
                     <div class="feature-card">
                         <div class="feature-icon-badge">
                             <img src="{{ asset('assets/img/icon-farm-fresh-quality.png') }}" alt="Farm Fresh Quality" class="feature-icon-img" width="64" height="64" loading="lazy">
                         </div>
-                        <span class="feature-title">Farm Fresh<br>Quality</span>
+                        <span class="feature-title">{!! __('front/home.feature_farm_fresh') !!}</span>
                     </div>
 
                     <div class="feature-card">
                         <div class="feature-icon-badge">
                             <img src="{{ asset('assets/img/icon-supports-sustainable-farming.png') }}" alt="Supports Sustainable Farming" class="feature-icon-img" width="64" height="64" loading="lazy">
                         </div>
-                        <span class="feature-title">Supports<br>Sustainable Farming</span>
+                        <span class="feature-title">{!! __('front/home.feature_sustainable') !!}</span>
                     </div>
                 </div>
             </div>
@@ -174,10 +170,9 @@
         <div class="products-container">
             <!-- Section Header -->
             <div class="section-header">
-                <h2 class="section-title">Our Premium Products</h2>
+                <h2 class="section-title">{{ __('front/home.products_title') }}</h2>
                 <p class="section-subtitle">
-                    Experience the purity and nutrition of traditional farm products,<br>
-                    crafted with love and care from our Gir cows.
+                    {!! __('front/home.products_subtitle') !!}
                 </p>
             </div>
 
@@ -186,16 +181,24 @@
                 <div class="products-grid" id="productsSlider" style="display: flex; flex-wrap: nowrap; transition: transform 0.5s ease; gap: clamp(1.15rem, 1.8vw, 1.75rem);">
                     @foreach($products as $category => $items)
                         @foreach($items as $item)
+                        @php
+                            $pName = trans('front/products_data.products.' . $item['name'] . '.name') !== 'front/products_data.products.' . $item['name'] . '.name'
+                                ? trans('front/products_data.products.' . $item['name'] . '.name')
+                                : $item['name'];
+                            $pDesc = trans('front/products_data.products.' . $item['name'] . '.description') !== 'front/products_data.products.' . $item['name'] . '.description'
+                                ? trans('front/products_data.products.' . $item['name'] . '.description')
+                                : $item['description'];
+                        @endphp
                         <div class="product-card" style="flex: 0 0 auto; width: calc(25% - 1.35rem); min-width: 260px;">
                             <div class="product-img-box">
-                                <img src="{{ asset($item['image']) }}" alt="{{ $item['name'] }}" width="300" height="300" loading="lazy">
+                                <img src="{{ asset($item['image']) }}" alt="{{ $pName }}" width="300" height="300" loading="lazy">
                             </div>
                             <div class="product-info">
-                                <h3 class="product-name">{{ $item['name'] }}</h3>
-                                <p class="product-desc">{{ $item['description'] }}</p>
+                                <h3 class="product-name">{{ $pName }}</h3>
+                                <p class="product-desc">{{ $pDesc }}</p>
                                 <div class="product-actions custom-product-actions">
-                                    <a href="#" class="btn-product-action custom-btn-view-more" data-name="{{ $item['name'] }}" data-image="{{ asset($item['image']) }}" data-desc="{{ $item['description'] }}" data-long-desc="{{ $item['long_description'] ?? '' }}">
-                                        <span>View More</span>
+                                    <a href="#" class="btn-product-action custom-btn-view-more" data-name="{{ $pName }}" data-image="{{ asset($item['image']) }}" data-desc="{{ $pDesc }}" data-long-desc="{{ $item['long_description'] ?? '' }}">
+                                        <span>{{ __('front/home.view_more') }}</span>
                                         <span class="btn-arrow" aria-hidden="true">
                                             <svg width="16" height="12" viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                 <path d="M1 6H14.5M14.5 6L9.5 1M14.5 6L9.5 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -223,13 +226,13 @@
         <div class="vedic-process-container">
             <div class="vedic-process-header fade-in-up">
                 <h4 class="vedic-process-eyebrow">
-                    Scriptural ritual
+                    {{ __('front/home.vedic_eyebrow') }}
                 </h4>
                 <h2 class="vedic-process-title">
-                    Panch Sanskar Vedic Bilona Process
+                    {{ __('front/home.vedic_title') }}
                 </h2>
                 <div class="vedic-process-subtitle-line">
-                    <p class="vedic-process-subtitle">Pure medicinal nectar prepared in five stages according to Charaka Samhita</p>
+                    <p class="vedic-process-subtitle">{{ __('front/home.vedic_subtitle') }}</p>
                     <span class="vedic-line"></span>
                 </div>
             </div>
@@ -240,36 +243,36 @@
                 <!-- Step 1 -->
                 <div class="vedic-step">
                     <div class="vedic-step-number">1</div>
-                    <h3 class="vedic-step-title">Milking rites</h3>
-                    <p class="vedic-step-desc">After satisfying the calves, milking is done by hand at sunrise, accompanied by the chanting of sacred mantras.</p>
+                    <h3 class="vedic-step-title">{{ __('front/home.vedic_step_1_title') }}</h3>
+                    <p class="vedic-step-desc">{{ __('front/home.vedic_step_1_desc') }}</p>
                 </div>
 
                 <!-- Step 2 -->
                 <div class="vedic-step">
                     <div class="vedic-step-number">2</div>
-                    <h3 class="vedic-step-title">Blending process</h3>
-                    <p class="vedic-step-desc">Boil the dung of indigenous cow in a clay pot on low heat for hours.</p>
+                    <h3 class="vedic-step-title">{{ __('front/home.vedic_step_2_title') }}</h3>
+                    <p class="vedic-step-desc">{{ __('front/home.vedic_step_2_desc') }}</p>
                 </div>
 
                 <!-- Step 3 -->
                 <div class="vedic-step">
                     <div class="vedic-step-number">3</div>
-                    <h3 class="vedic-step-title">Rite of passage</h3>
-                    <p class="vedic-step-desc">Cool the milk, add the desi mixture and store the natural curd in an earthen vessel overnight.</p>
+                    <h3 class="vedic-step-title">{{ __('front/home.vedic_step_3_title') }}</h3>
+                    <p class="vedic-step-desc">{{ __('front/home.vedic_step_3_desc') }}</p>
                 </div>
 
                 <!-- Step 4 -->
                 <div class="vedic-step">
                     <div class="vedic-step-number">4</div>
-                    <h3 class="vedic-step-title">Churning rites</h3>
-                    <p class="vedic-step-desc">During Brahma Muhurat, curd is churned in both directions with a wooden spoon to make butter.</p>
+                    <h3 class="vedic-step-title">{{ __('front/home.vedic_step_4_title') }}</h3>
+                    <p class="vedic-step-desc">{{ __('front/home.vedic_step_4_desc') }}</p>
                 </div>
 
                 <!-- Step 5 -->
                 <div class="vedic-step vedic-step-final">
                     <div class="vedic-step-number">5</div>
-                    <h3 class="vedic-step-title">Heating & Detection</h3>
-                    <p class="vedic-step-desc">Cook butter in a brass or earthenware vessel over low heat to make golden granules.</p>
+                    <h3 class="vedic-step-title">{{ __('front/home.vedic_step_5_title') }}</h3>
+                    <p class="vedic-step-desc">{{ __('front/home.vedic_step_5_desc') }}</p>
                 </div>
             </div>
         </div>
@@ -281,11 +284,11 @@
             <div class="premium-why-header fade-in-up">
                 <h4 class="premium-why-eyebrow">
                     <span class="eyebrow-line"></span>
-                    WHY CHOOSE OUR GAUSHALA PRODUCTS?
+                    {{ __('front/home.why_eyebrow') }}
                     <span class="eyebrow-line"></span>
                 </h4>
                 <h2 class="premium-why-title">
-                    A Tradition of Purity<br>in <span class="accent-text">Every Product</span>
+                    {!! __('front/home.why_title') !!}
                 </h2>
                 <div class="premium-why-divider">
                     <i class="fa-solid fa-leaf"></i>
@@ -293,7 +296,7 @@
                     <i class="fa-solid fa-leaf"></i>
                 </div>
                 <p class="premium-why-subtitle">
-                    Our products are crafted with love, care and traditional wisdom<br>to bring you natural wellness and a healthier tomorrow.
+                    {!! __('front/home.why_subtitle') !!}
                 </p>
             </div>
 
@@ -303,8 +306,8 @@
                     <div class="premium-card-icon">
                         <img src="{{ asset('assets/img/ahimsa.png') }}" alt="Ahimsa Milk" loading="lazy">
                     </div>
-                    <h3 class="premium-card-title">Ahimsa Milk</h3>
-                    <p class="premium-card-desc">Ethically sourced milk from our desi cows, ensuring purity, nutrition and compassion in every drop.</p>
+                    <h3 class="premium-card-title">{{ __('front/home.why_1_title') }}</h3>
+                    <p class="premium-card-desc">{{ __('front/home.why_1_desc') }}</p>
                 </div>
 
                 <!-- Card 2 -->
@@ -312,8 +315,8 @@
                     <div class="premium-card-icon">
                         <img src="{{ asset('assets/img/trd-process.png') }}" alt="Traditional Processing" loading="lazy">
                     </div>
-                    <h3 class="premium-card-title">Traditional Processing</h3>
-                    <p class="premium-card-desc">Our products are prepared using age-old traditional methods to preserve their natural goodness and purity.</p>
+                    <h3 class="premium-card-title">{{ __('front/home.why_2_title') }}</h3>
+                    <p class="premium-card-desc">{{ __('front/home.why_2_desc') }}</p>
                 </div>
 
                 <!-- Card 3 -->
@@ -321,8 +324,8 @@
                     <div class="premium-card-icon">
                         <img src="{{ asset('assets/img/wooden.png') }}" alt="Wooden Bilona" loading="lazy">
                     </div>
-                    <h3 class="premium-card-title">Wooden Bilona</h3>
-                    <p class="premium-card-desc">We use traditional wooden bilona churners to retain maximum nutrients and authentic taste.</p>
+                    <h3 class="premium-card-title">{{ __('front/home.why_3_title') }}</h3>
+                    <p class="premium-card-desc">{{ __('front/home.why_3_desc') }}</p>
                 </div>
 
                 <!-- Card 4 -->
@@ -330,8 +333,8 @@
                     <div class="premium-card-icon">
                         <img src="{{ asset('assets/img/nabl.png') }}" alt="NABL Certified" loading="lazy">
                     </div>
-                    <h3 class="premium-card-title">NABL Certified</h3>
-                    <p class="premium-card-desc">Our products are tested in NABL accredited laboratories to ensure highest quality, purity and safety for your family.</p>
+                    <h3 class="premium-card-title">{{ __('front/home.why_4_title') }}</h3>
+                    <p class="premium-card-desc">{{ __('front/home.why_4_desc') }}</p>
                 </div>
             </div>
         </div>
@@ -342,8 +345,8 @@
         <div class="process-container">
             <!-- Section Header -->
             <div class="process-header">
-                <h2 class="process-title">From Our Farm To Your Home</h2>
-                <p class="process-subtitle">A simple, transparent process to bring you the purest products.</p>
+                <h2 class="process-title">{{ __('front/home.process_title') }}</h2>
+                <p class="process-subtitle">{{ __('front/home.process_subtitle') }}</p>
             </div>
 
             <!-- Steps Chain Container -->
@@ -364,8 +367,8 @@
                             <img src="{{ asset('assets/img/process-step-1-cow.png') }}" alt="Caring for Gir Cows" class="process-icon-img" width="76" height="76" loading="lazy">
                         </div>
                         <span class="step-num">1</span>
-                        <h3 class="step-title">Caring for Gir Cows</h3>
-                        <p class="step-desc">with love and care</p>
+                        <h3 class="step-title">{{ __('front/home.process_1_title') }}</h3>
+                        <p class="step-desc">{{ __('front/home.process_1_desc') }}</p>
                     </div>
 
                     <!-- Step 2: Traditional methods of production -->
@@ -374,8 +377,8 @@
                             <img src="{{ asset('assets/img/process-step-2-traditional.png') }}" alt="Traditional methods of production" class="process-icon-img" width="76" height="76" loading="lazy">
                         </div>
                         <span class="step-num">2</span>
-                        <h3 class="step-title">Traditional</h3>
-                        <p class="step-desc">methods of production</p>
+                        <h3 class="step-title">{{ __('front/home.process_2_title') }}</h3>
+                        <p class="step-desc">{{ __('front/home.process_2_desc') }}</p>
                     </div>
 
                     <!-- Step 3: Quality check and packaging -->
@@ -384,8 +387,8 @@
                             <img src="{{ asset('assets/img/process-step-3-quality.png') }}" alt="Quality check and packaging" class="process-icon-img" width="76" height="76" loading="lazy">
                         </div>
                         <span class="step-num">3</span>
-                        <h3 class="step-title">Quality</h3>
-                        <p class="step-desc">check and packaging</p>
+                        <h3 class="step-title">{{ __('front/home.process_3_title') }}</h3>
+                        <p class="step-desc">{{ __('front/home.process_3_desc') }}</p>
                     </div>
 
                     <!-- Step 4: Delivered fresh to your home -->
@@ -394,8 +397,8 @@
                             <img src="{{ asset('assets/img/process-step-4-delivered.png') }}" alt="Delivered fresh to your home" class="process-icon-img" width="76" height="76" loading="lazy">
                         </div>
                         <span class="step-num">4</span>
-                        <h3 class="step-title">Delivered</h3>
-                        <p class="step-desc">fresh to your home</p>
+                        <h3 class="step-title">{{ __('front/home.process_4_title') }}</h3>
+                        <p class="step-desc">{{ __('front/home.process_4_desc') }}</p>
                     </div>
                 </div>
             </div>
@@ -430,8 +433,8 @@
                     <path d="M32 92C20 98 16 106 25 108C34 110 42 102 32 92Z" fill="#73410c" opacity="0.85"/>
                 </svg>
                 <div class="brush-text">
-                    <span class="brush-line-1">Our Heritage</span>
-                    <span class="brush-line-2">Our Strength</span>
+                    <span class="brush-line-1">{{ __('front/home.about_brush_1') }}</span>
+                    <span class="brush-line-2">{{ __('front/home.about_brush_2') }}</span>
                 </div>
             </div>
 
@@ -449,7 +452,7 @@
                         <!-- Top curved text: • 100% PURE & NATURAL GIR COW PRODUCTS • -->
                         <text class="seal-arc-text">
                             <textPath href="#sealArcPath" startOffset="50%" text-anchor="middle">
-                                • 100% PURE &amp; NATURAL PRODUCTS •
+                                {!! __('front/home.about_seal_arc') !!}
                             </textPath>
                         </text>
                     </svg>
@@ -457,8 +460,8 @@
                     <!-- Center Seal Typography -->
                     <div class="seal-content">
                         <span class="seal-number">100%</span>
-                        <span class="seal-title">Natural</span>
-                        <span class="seal-subtitle">Products</span>
+                        <span class="seal-title">{{ __('front/home.about_seal_title') }}</span>
+                        <span class="seal-subtitle">{{ __('front/home.about_seal_subtitle') }}</span>
                     </div>
 
                     <!-- Botanical Fresh Green Leaves -->
@@ -498,17 +501,14 @@
         <!-- Main Content Column -->
         <div class="about-container">
             <div class="about-content">
-                <span class="about-tag">ABOUT US</span>
-                <h2 class="about-title">Our Journey<br>From Farm to Family</h2>
+                <span class="about-tag">{{ __('front/home.about_tag') }}</span>
+                <h2 class="about-title">{!! __('front/home.about_title') !!}</h2>
                 <p class="about-desc">
-                    We are committed to preserving the ancient wisdom of Indian farming and
-                    bringing pure, natural and high-quality products to your home. Our focus is on
-                    sustainable farming, Gir cow protection and delivering nutrition-rich products
-                    for a healthier society.
+                    {{ __('front/home.about_desc') }}
                 </p>
                 <div class="about-cta">
                     <a href="{{ route('product') }}" class="btn-about" id="aboutStoryBtn">
-                        <span>Our Products</span>
+                        <span>{{ __('front/home.about_cta') }}</span>
                         <span class="btn-arrow" aria-hidden="true">
                             <svg width="18" height="12" viewBox="0 0 18 12" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M1 6H16.5M16.5 6L11 1M16.5 6L11 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -527,7 +527,7 @@
 
         <div class="testimonials-container">
             <!-- Section Title -->
-            <h2 class="testimonials-title">What Our Customers Say</h2>
+            <h2 class="testimonials-title">{{ __('front/home.testimonials_title') }}</h2>
 
             <!-- Slider Wrapper with Navigation Arrows -->
             <div class="testimonials-slider-wrapper">
@@ -540,11 +540,11 @@
                             <img src="{{ asset('assets/img/customer-priya.jpg') }}" alt="Priya Sharma - Satisfied Customer" width="80" height="80" loading="lazy">
                         </div>
                         <blockquote class="testimonial-quote" itemprop="reviewBody">
-                            “The ghee is absolutely pure and aromatic. You can feel the difference in quality. Highly recommended!”
+                            {{ __('front/home.testimonial_1_quote') }}
                         </blockquote>
                         <div class="testimonial-meta">
                             <h3 class="testimonial-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
-                                <span itemprop="name">Priya Sharma</span>
+                                <span itemprop="name">{{ __('front/home.testimonial_1_author') }}</span>
                             </h3>
                             <div class="testimonial-stars" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating" aria-label="5 out of 5 stars rating">
                                 <meta itemprop="ratingValue" content="5">
@@ -564,11 +564,11 @@
                             <img src="{{ asset('assets/img/customer-rahul.jpg') }}" alt="Rahul Mehta - Satisfied Customer" width="80" height="80" loading="lazy">
                         </div>
                         <blockquote class="testimonial-quote" itemprop="reviewBody">
-                            “Amazing products and excellent service. The sweets taste just like homemade.”
+                            {{ __('front/home.testimonial_2_quote') }}
                         </blockquote>
                         <div class="testimonial-meta">
                             <h3 class="testimonial-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
-                                <span itemprop="name">Rahul Mehta</span>
+                                <span itemprop="name">{{ __('front/home.testimonial_2_author') }}</span>
                             </h3>
                             <div class="testimonial-stars" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating" aria-label="5 out of 5 stars rating">
                                 <meta itemprop="ratingValue" content="5">
@@ -588,11 +588,11 @@
                             <img src="{{ asset('assets/img/customer-neha.jpg') }}" alt="Neha Patel - Satisfied Customer" width="80" height="80" loading="lazy">
                         </div>
                         <blockquote class="testimonial-quote" itemprop="reviewBody">
-                            “I love their colostrum powder. It has really improved my family's immunity.”
+                            {{ __('front/home.testimonial_3_quote') }}
                         </blockquote>
                         <div class="testimonial-meta">
                             <h3 class="testimonial-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
-                                <span itemprop="name">Neha Patel</span>
+                                <span itemprop="name">{{ __('front/home.testimonial_3_author') }}</span>
                             </h3>
                             <div class="testimonial-stars" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating" aria-label="5 out of 5 stars rating">
                                 <meta itemprop="ratingValue" content="5">
@@ -615,8 +615,8 @@
         <div class="blog-container">
            
             <!-- Section Title & Subtitle -->
-            <h2 class="blog-section-title">Our Farm Stories &amp; Insights</h2>
-            <p class="blog-section-subtitle">Learn more about healthy living, traditional farming and product benefits.</p>
+            <h2 class="blog-section-title">{!! __('front/home.blog_title') !!}</h2>
+            <p class="blog-section-subtitle">{{ __('front/home.blog_subtitle') }}</p>
 
             <!-- Blog Posts Grid (3 Cards) -->
             <div class="blog-grid">
@@ -626,12 +626,12 @@
                         <img src="{{ asset('assets/img/blog-ghee.jpg') }}" alt="Health Benefits of Gir Cow Ghee - Pure Vedic A2 Ghee" width="400" height="225" loading="lazy" itemprop="image">
                     </div>
                     <div class="blog-content">
-                        <h3 class="blog-title" itemprop="headline">Health Benefits of Gir Cow Ghee</h3>
+                        <h3 class="blog-title" itemprop="headline">{{ __('front/home.blog_1_title') }}</h3>
                         <meta itemprop="description" content="Discover the remarkable Ayurvedic and nutritional health benefits of pure Gir cow Vedic A2 bilona ghee for digestion, brain health and natural vitality.">
                         <meta itemprop="datePublished" content="2026-09-15T09:00:00+05:30">
                         <meta itemprop="author" content="Nagaldham Farm">
                         <a href="#blog" class="blog-read-more" itemprop="url">
-                            <span>Read More</span>
+                            <span>{{ __('front/home.blog_read_more') }}</span>
                             <span class="btn-arrow" aria-hidden="true">&rarr;</span>
                         </a>
                     </div>
@@ -643,12 +643,12 @@
                         <img src="{{ asset('assets/img/blog-cows.jpg') }}" alt="Why Gir Cow Products are Better for Your Health - Organic A2 Dairy" width="400" height="225" loading="lazy" itemprop="image">
                     </div>
                     <div class="blog-content">
-                        <h3 class="blog-title" itemprop="headline">Why Gir Cow Products are Better for Your Health</h3>
+                        <h3 class="blog-title" itemprop="headline">{{ __('front/home.blog_2_title') }}</h3>
                         <meta itemprop="description" content="Understand why indigenous Gir cow A2 beta-casein dairy products are superior for lactose tolerance, gut immunity, and heart wellness compared to conventional dairy.">
                         <meta itemprop="datePublished" content="2026-09-18T10:30:00+05:30">
                         <meta itemprop="author" content="Nagaldham Farm">
                         <a href="#blog" class="blog-read-more" itemprop="url">
-                            <span>Read More</span>
+                            <span>{{ __('front/home.blog_read_more') }}</span>
                             <span class="btn-arrow" aria-hidden="true">&rarr;</span>
                         </a>
                     </div>
@@ -660,12 +660,12 @@
                         <img src="{{ asset('assets/img/blog-sweets.jpg') }}" alt="Traditional Indian Sweets and Their Nutritional Value - Pure Ghee Sweets" width="400" height="225" loading="lazy" itemprop="image">
                     </div>
                     <div class="blog-content">
-                        <h3 class="blog-title" itemprop="headline">Traditional Indian Sweets and Their Nutritional Value</h3>
+                        <h3 class="blog-title" itemprop="headline">{{ __('front/home.blog_3_title') }}</h3>
                         <meta itemprop="description" content="Explore how pure A2 Gir cow ghee sweets crafted with natural sweeteners provide wholesome energy, rich micronutrients, and authentic festive goodness.">
                         <meta itemprop="datePublished" content="2026-09-22T11:00:00+05:30">
                         <meta itemprop="author" content="Nagaldham Farm">
                         <a href="#blog" class="blog-read-more" itemprop="url">
-                            <span>Read More</span>
+                            <span>{{ __('front/home.blog_read_more') }}</span>
                             <span class="btn-arrow" aria-hidden="true">&rarr;</span>
                         </a>
                     </div>
@@ -685,11 +685,10 @@
             <!-- Left Column: Typography matching reference image -->
             <div class="cta-content">
                 <h2 class="cta-title">
-                    Stay Connected<br>
-                    for a Healthier Tomorrow
+                    {!! __('front/home.cta_title') !!}
                 </h2>
                 <p class="cta-subtitle">
-                    Subscribe to get the latest updates, offers and health tips.
+                    {{ __('front/home.cta_subtitle') }}
                 </p>
             </div>
 
@@ -698,13 +697,13 @@
                 <!-- Call Button (Warm Caramel Amber styled like Subscribe button) -->
                 <a href="tel:{{ config('settings.contact_tel', '+919925790544') }}" class="cta-btn cta-btn-call" id="ctaCallBtn" aria-label="Call {{ config('settings.contact', '+91 99257 90544') }}">
                     <i class="fa-solid fa-phone cta-btn-icon"></i>
-                    <span>Call: {{ config('settings.contact') }}</span>
+                    <span>{{ __('front/home.cta_call') }} {{ config('settings.contact') }}</span>
                 </a>
 
                 <!-- WhatsApp Button (Vivid Green) -->
                 <a href="https://wa.me/{{ config('settings.whatsapp_wa') }}" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn-whatsapp" id="ctaWhatsappBtn" aria-label="Chat on WhatsApp">
                     <i class="fa-brands fa-whatsapp cta-btn-icon"></i>
-                    <span>WhatsApp Us</span>
+                    <span>{{ __('front/home.cta_whatsapp') }}</span>
                 </a>
             </div>
         </div>

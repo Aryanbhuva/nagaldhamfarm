@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'nav_home' => 'હોમ',
+    'nav_products' => 'ઉત્પાદનો',
+    'nav_about' => 'અમારા વિશે',
+    'nav_farm' => 'અમારું ફાર્મ',
+    'nav_blog' => 'બ્લોગ',
+    'nav_contact' => 'સંપર્ક',
+    'call_prefix' => 'કૉલ કરો:',
+    'whatsapp_us' => 'વોટ્સએપ કરો',
+    'footer_desc' => 'વધુ સ્વસ્થ અને સુખી જીવન માટે કુદરતી ડેરી અને ફાર્મ ઉત્પાદનો. અમારા ફાર્મથી તમારા પરિવાર સુધી શુદ્ધતા પહોંચાડવી.',
+    'footer_quick_links' => 'ઝડપી લિંક્સ',
+    'footer_our_products' => 'અમારા ઉત્પાદનો',
+    'footer_prod_ghee' => 'ગીર ગાયનું ઘી',
+    'footer_prod_sweets' => 'પરંપરાગત મીઠાઈઓ',
+    'footer_prod_colostrum' => 'કોલોસ્ટ્રમ પાવડર',
+    'footer_prod_cow_dung' => 'ગોબર ઉત્પાદનો',
+    'footer_prod_combo' => 'કોમ્બો પેકેજ',
+    'footer_prod_all' => 'બધા ઉત્પાદનો',
+    'footer_contact_us' => 'સંપર્ક કરો',
+    'footer_hours' => 'સોમ – શનિ: સવારે ૮:૦૦ – સાંજે ૭:૦૦',
+    'footer_copyright' => 'નાગલધામ ફાર્મ. સર્વ હક સ્વાધીન.',
+    'footer_health_message' => 'વધુ સ્વસ્થ આવતીકાલ માટે શુદ્ધ, ફાર્મ-ફ્રેશ ગુણવત્તાથી તમારા જીવનનું પોષણ.',
+];

@@ -8,17 +8,17 @@
         <div class="product-hero-content">
             <!-- Breadcrumbs -->
             <nav class="product-breadcrumbs">
-                <a href="{{ route('home') }}">Home</a>
+                <a href="{{ route('home') }}">{{ __('front/product.breadcrumb_home') }}</a>
                 <span class="separator">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
                 </span>
-                <span class="current">Products</span>
+                <span class="current">{{ __('front/product.breadcrumb_products') }}</span>
             </nav>
 
-            <h1 class="product-hero-heading">Our Products</h1>
-            <h2 class="product-hero-subheading">Pure, Natural & Traditional</h2>
+            <h1 class="product-hero-heading">{{ __('front/product.hero_heading') }}</h1>
+            <h2 class="product-hero-subheading">{{ __('front/product.hero_subheading') }}</h2>
             <p class="product-hero-text">
-                Discover the goodness of our Gaushala and organic farm products. Nourishing your family with purity, tradition and the natural care of our Gir cows.
+                {{ __('front/product.hero_text') }}
             </p>
 
             <div class="product-hero-features">
@@ -26,25 +26,25 @@
                     <div class="feature-icon">
                         <i class="fa-solid fa-leaf fa-2x"></i>
                     </div>
-                    <span class="feature-text">100% Natural<br>& Pure</span>
+                    <span class="feature-text">{!! __('front/product.feature_natural') !!}</span>
                 </div>
                 <div class="product-feature-item">
                     <div class="feature-icon">
                         <i class="fa-solid fa-house fa-2x"></i>
                     </div>
-                    <span class="feature-text">Farm Fresh<br>Quality</span>
+                    <span class="feature-text">{!! __('front/product.feature_fresh') !!}</span>
                 </div>
                 <div class="product-feature-item">
                     <div class="feature-icon">
                         <i class="fa-solid fa-basket-shopping fa-2x"></i>
                     </div>
-                    <span class="feature-text">Traditional<br>Methods</span>
+                    <span class="feature-text">{!! __('front/product.feature_traditional') !!}</span>
                 </div>
                 <div class="product-feature-item">
                     <div class="feature-icon">
                         <i class="fa-solid fa-cube fa-2x"></i>
                     </div>
-                    <span class="feature-text">Supports<br>Sustainable Farming</span>
+                    <span class="feature-text">{!! __('front/product.feature_sustainable') !!}</span>
                 </div>
             </div>
         </div>
@@ -58,13 +58,18 @@
         <!-- Top Categories Bar -->
         <div class="shop-categories-row">
             @foreach($categories as $category)
-            <div class="shop-category-card">
+            @php
+                $catLabel = trans('front/products_data.categories.' . $category['name']) !== 'front/products_data.categories.' . $category['name']
+                    ? trans('front/products_data.categories.' . $category['name'])
+                    : $category['name'];
+            @endphp
+            <div class="shop-category-card" data-category-key="{{ $category['name'] }}">
                 <div class="category-img-box">
-                    <img src="{{ asset($category['image']) }}" alt="{{ $category['name'] }}">
+                    <img src="{{ asset($category['image']) }}" alt="{{ $catLabel }}">
                 </div>
                 <div class="category-info">
-                    <h3>{{ $category['name'] }}</h3>
-                    <p>{{ $category['count'] }} Products</p>
+                    <h3>{{ $catLabel }}</h3>
+                    <p>{{ $category['count'] }} {{ __('front/product.products_count_suffix') }}</p>
                 </div>
                 <div class="category-arrow">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
@@ -78,23 +83,28 @@
             <aside class="shop-sidebar">
                 <!-- Search -->
                 <div class="sidebar-widget">
-                    <h4 class="widget-title">Search Products</h4>
+                    <h4 class="widget-title">{{ __('front/product.search_title') }}</h4>
                     <div class="search-box">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-                        <input type="text" id="product-search" placeholder="Search products...">
+                        <input type="text" id="product-search" placeholder="{{ __('front/product.search_placeholder') }}">
                     </div>
                 </div>
 
                 <!-- Categories -->
                 <div class="sidebar-widget">
-                    <h4 class="widget-title">Categories</h4>
+                    <h4 class="widget-title">{{ __('front/product.categories_title') }}</h4>
                     <ul class="checkbox-list" id="category-filters">
                         @foreach($categories as $category)
+                        @php
+                            $catLabel = trans('front/products_data.categories.' . $category['name']) !== 'front/products_data.categories.' . $category['name']
+                                ? trans('front/products_data.categories.' . $category['name'])
+                                : $category['name'];
+                        @endphp
                         <li>
                             <label class="checkbox-label">
                                 <input type="checkbox" value="{{ $category['name'] }}" class="filter-checkbox category-checkbox">
                                 <span class="checkmark"></span>
-                                {{ $category['name'] }} ({{ $category['count'] }})
+                                {{ $catLabel }} ({{ $category['count'] }})
                             </label>
                         </li>
                         @endforeach
@@ -103,25 +113,25 @@
 
                 <!-- Product Type -->
                 <div class="sidebar-widget">
-                    <h4 class="widget-title">Product Type</h4>
+                    <h4 class="widget-title">{{ __('front/product.product_type_title') }}</h4>
                     <ul class="checkbox-list">
                         <li>
-                            <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span>Ghee (1)</label>
+                            <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span>{{ __('front/product.type_ghee') }}</label>
                         </li>
                         <li>
-                            <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span>Pooja Items (2)</label>
+                            <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span>{{ __('front/product.type_pooja') }}</label>
                         </li>
                         <li>
-                            <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span>Dairy Products (4)</label>
+                            <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span>{{ __('front/product.type_dairy') }}</label>
                         </li>
                         <li>
-                            <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span>Sweets (8)</label>
+                            <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span>{{ __('front/product.type_sweets') }}</label>
                         </li>
                         <li>
-                            <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span>Grains & Pulses (7)</label>
+                            <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span>{{ __('front/product.type_grains') }}</label>
                         </li>
                         <li>
-                            <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span>Oils (2)</label>
+                            <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span>{{ __('front/product.type_oils') }}</label>
                         </li>
                     </ul>
                 </div>
@@ -130,10 +140,10 @@
                 <div class="sidebar-promo">
                     <img src="{{ asset('assets/img/home-hero.webp') }}" alt="Promo" class="promo-bg">
                     <div class="promo-content">
-                        <h5>Pure Products</h5>
-                        <h4>From Our Farm</h4>
-                        <p>Natural, chemical-free and traditionally prepared for a healthier tomorrow.</p>
-                        <a href="#" class="promo-btn">Know Our Farm &rarr;</a>
+                        <h5>{{ __('front/product.promo_subtitle') }}</h5>
+                        <h4>{{ __('front/product.promo_title') }}</h4>
+                        <p>{{ __('front/product.promo_desc') }}</p>
+                        <a href="#" class="promo-btn">{{ __('front/product.promo_btn') }} &rarr;</a>
                     </div>
                 </div>
             </aside>
@@ -141,24 +151,35 @@
             <!-- Main Product Grid -->
             <div class="shop-content">
                 <div class="shop-header">
-                    <h2 class="shop-title">All Products</h2>
+                    <h2 class="shop-title">{{ __('front/product.all_products') }}</h2>
                     <div class="shop-sort">
                         <select class="sort-select" id="product-sort">
-                            <option value="latest">Sort by: Latest First</option>
+                            <option value="latest">{{ __('front/product.sort_latest') }}</option>
                         </select>
                     </div>
                 </div>
 
                 <div class="products-grid" id="products-grid">
                     @foreach($allProducts as $product)
+                    @php
+                        $pName = trans('front/products_data.products.' . $product['name'] . '.name') !== 'front/products_data.products.' . $product['name'] . '.name'
+                            ? trans('front/products_data.products.' . $product['name'] . '.name')
+                            : $product['name'];
+                        $pDesc = trans('front/products_data.products.' . $product['name'] . '.description') !== 'front/products_data.products.' . $product['name'] . '.description'
+                            ? trans('front/products_data.products.' . $product['name'] . '.description')
+                            : $product['description'];
+                        $pCat = trans('front/products_data.categories.' . $product['category']) !== 'front/products_data.categories.' . $product['category']
+                            ? trans('front/products_data.categories.' . $product['category'])
+                            : $product['category'];
+                    @endphp
                     <div class="product-card" data-category="{{ $product['category'] }}">
                         <div class="product-img-box">
-                            <img src="{{ asset($product['image']) }}" alt="{{ $product['name'] }}">
+                            <img src="{{ asset($product['image']) }}" alt="{{ $pName }}">
                         </div>
                         <div class="product-details">
-                            <span class="product-category-badge">{{ $product['category'] }}</span>
-                            <h3 class="product-name">{{ $product['name'] }}</h3>
-                            <p class="product-desc">{{ $product['description'] }}</p>
+                            <span class="product-category-badge">{{ $pCat }}</span>
+                            <h3 class="product-name">{{ $pName }}</h3>
+                            <p class="product-desc">{{ $pDesc }}</p>
                             <div class="product-bottom">
                                 {{-- <div class="price-rating">
                                     <div class="product-price">₹{{ $product['price'] }}</div>
@@ -175,7 +196,7 @@
                                 </div> --}}
                             </div>
                             <div class="product-action-buttons">
-                                <a href="#" class="btn-view-more" data-name="{{ $product['name'] }}" data-image="{{ asset($product['image']) }}" data-desc="{{ $product['description'] }}" data-long-desc="{{ $product['long_description'] ?? '' }}">View More <i class="fa fa-arrow-right"></i></a>
+                                <a href="#" class="btn-view-more" data-name="{{ $pName }}" data-image="{{ asset($product['image']) }}" data-desc="{{ $pDesc }}" data-long-desc="{{ $product['long_description'] ?? '' }}">{{ __('front/product.view_more') }} <i class="fa fa-arrow-right"></i></a>
                                 <a href="#" class="btn-action btn-call"><i class="fa fa-phone"></i></a>
                                 <a href="#" class="btn-action btn-wa"><i class="fa-brands fa-whatsapp"></i></a>
                             </div>
@@ -199,11 +220,10 @@
             <!-- Left Column: Typography matching reference image -->
             <div class="cta-content">
                 <h2 class="cta-title">
-                    Stay Connected<br>
-                    for a Healthier Tomorrow
+                    {!! __('front/product.cta_title') !!}
                 </h2>
                 <p class="cta-subtitle">
-                    Subscribe to get the latest updates, offers and health tips.
+                    {{ __('front/product.cta_subtitle') }}
                 </p>
             </div>
 
@@ -212,13 +232,13 @@
                 <!-- Call Button (Warm Caramel Amber styled like Subscribe button) -->
                 <a href="tel:{{ config('settings.contact_tel', '+919925790544') }}" class="cta-btn cta-btn-call" id="ctaCallBtn" aria-label="Call {{ config('settings.contact', '+91 99257 90544') }}">
                     <i class="fa-solid fa-phone cta-btn-icon"></i>
-                    <span>Call: {{ config('settings.contact') }}</span>
+                    <span>{{ __('front/product.cta_call') }} {{ config('settings.contact') }}</span>
                 </a>
 
                 <!-- WhatsApp Button (Vivid Green) -->
                 <a href="https://wa.me/{{ config('settings.whatsapp_wa') }}" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn-whatsapp" id="ctaWhatsappBtn" aria-label="Chat on WhatsApp">
                     <i class="fa-brands fa-whatsapp cta-btn-icon"></i>
-                    <span>WhatsApp Us</span>
+                    <span>{{ __('front/product.cta_whatsapp') }}</span>
                 </a>
             </div>
         </div>
@@ -240,7 +260,7 @@
         const topCategoryCards = document.querySelectorAll('.shop-category-card');
         topCategoryCards.forEach(card => {
             card.addEventListener('click', function() {
-                const categoryName = this.querySelector('h3').textContent.trim();
+                const categoryName = this.dataset.categoryKey || this.querySelector('h3').textContent.trim();
                 
                 // Clear all category checkboxes
                 categoryCheckboxes.forEach(cb => cb.checked = false);

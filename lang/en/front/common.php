@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'nav_home' => 'Home',
+    'nav_products' => 'Products',
+    'nav_about' => 'About Us',
+    'nav_farm' => 'Our Farm',
+    'nav_blog' => 'Blog',
+    'nav_contact' => 'Contact',
+    'call_prefix' => 'Call:',
+    'whatsapp_us' => 'WhatsApp Us',
+    'footer_desc' => 'Natural dairy and farm products for a healthier and happier life. Bringing purity from our farms to your family.',
+    'footer_quick_links' => 'Quick Links',
+    'footer_our_products' => 'Our Products',
+    'footer_prod_ghee' => 'Gir Cow Ghee',
+    'footer_prod_sweets' => 'Traditional Sweets',
+    'footer_prod_colostrum' => 'Colostrum Powder',
+    'footer_prod_cow_dung' => 'Cow Dung Products',
+    'footer_prod_combo' => 'Combo Packages',
+    'footer_prod_all' => 'All Products',
+    'footer_contact_us' => 'Contact Us',
+    'footer_hours' => 'Mon – Sat: 8:00 AM – 7:00 PM',
+    'footer_copyright' => 'Nagaldham Farm. All rights reserved.',
+    'footer_health_message' => 'Nourishing your life with pure, farm-fresh goodness for a healthier tomorrow.',
+];

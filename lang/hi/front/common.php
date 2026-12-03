@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'nav_home' => 'होम',
+    'nav_products' => 'उत्पाद',
+    'nav_about' => 'हमारे बारे में',
+    'nav_farm' => 'हमारा फ़ार्म',
+    'nav_blog' => 'ब्लॉग',
+    'nav_contact' => 'संपर्क',
+    'call_prefix' => 'कॉल करें:',
+    'whatsapp_us' => 'व्हाट्सएप करें',
+    'footer_desc' => 'अधिक स्वस्थ और खुशहाल जीवन के लिए प्राकृतिक डेयरी और फ़ार्म उत्पाद। हमारे फ़ार्म से आपके परिवार तक शुद्धता पहुंचाना।',
+    'footer_quick_links' => 'त्वरित लिंक',
+    'footer_our_products' => 'हमारे उत्पाद',
+    'footer_prod_ghee' => 'गिर गाय का घी',
+    'footer_prod_sweets' => 'पारंपरिक मिठाइयाँ',
+    'footer_prod_colostrum' => 'कोलोस्ट्रम पाउडर',
+    'footer_prod_cow_dung' => 'गोबर उत्पाद',
+    'footer_prod_combo' => 'कॉम्बो पैकेज',
+    'footer_prod_all' => 'सभी उत्पाद',
+    'footer_contact_us' => 'संपर्क करें',
+    'footer_hours' => 'सोम – शनि: सुबह 8:00 – शाम 7:00',
+    'footer_copyright' => 'नागलधाम फ़ार्म। सर्वाधिकार सुरक्षित।',
+    'footer_health_message' => 'अधिक स्वस्थ कल के लिए शुद्ध, फ़ार्म-फ्रेश गुणवत्ता से आपके जीवन का पोषण।',
+];

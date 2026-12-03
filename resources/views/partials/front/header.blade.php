@@ -18,28 +18,38 @@
         <nav class="header-nav" id="desktopNav" aria-label="Main Navigation">
             <ul class="header-nav-list">
                 <li class="nav-item">
-                    <a href="{{ url('/') }}" class="nav-link {{ request()->routeIs('home') || request()->is('/') ? 'active' : '' }}">Home</a>
+                    <a href="{{ url('/') }}" class="nav-link {{ request()->routeIs('home') || request()->is('/') ? 'active' : '' }}">{{ __('front/common.nav_home') }}</a>
                 </li>
                 <li class="nav-item">
-                    <a href="{{ route('product') }}" class="nav-link {{ request()->routeIs('product') ? 'active' : '' }}">Products</a>
+                    <a href="{{ route('product') }}" class="nav-link {{ request()->routeIs('product') ? 'active' : '' }}">{{ __('front/common.nav_products') }}</a>
                 </li>
                 <li class="nav-item">
-                    <a href="{{ url('/#about') }}" class="nav-link">About Us</a>
+                    <a href="{{ url('/#about') }}" class="nav-link">{{ __('front/common.nav_about') }}</a>
                 </li>
                 <li class="nav-item">
-                    <a href="{{ url('/#process') }}" class="nav-link">Our Farm</a>
+                    <a href="{{ url('/#process') }}" class="nav-link">{{ __('front/common.nav_farm') }}</a>
                 </li>
                 <li class="nav-item">
-                    <a href="{{ url('/#blog') }}" class="nav-link">Blog</a>
+                    <a href="{{ url('/#blog') }}" class="nav-link">{{ __('front/common.nav_blog') }}</a>
                 </li>
                 <li class="nav-item">
-                    <a href="{{ url('/#cta-contact') }}" class="nav-link">Contact</a>
+                    <a href="{{ url('/#cta-contact') }}" class="nav-link">{{ __('front/common.nav_contact') }}</a>
                 </li>
             </ul>
         </nav>
 
-        <!-- 3. Right Action: Simple Premium Call Button -->
+        <!-- 3. Right Action: Language Switcher & Simple Premium Call Button -->
         <div class="header-actions">
+            <div class="lang-switcher" style="display:flex;align-items:center;gap:4px;margin-right:10px;background:rgba(255,255,255,0.92);backdrop-filter:blur(8px);padding:4px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,0.12);border:1px solid rgba(107,68,35,0.18);">
+                @foreach(config('localization.locale_names', ['en' => 'English', 'gu' => 'ગુજરાતી', 'hi' => 'हिन्दी']) as $code => $name)
+                    <a href="{{ request()->fullUrlWithQuery(['lang' => $code]) }}"
+                       class="lang-link {{ app()->getLocale() === $code ? 'active' : '' }}"
+                       style="font-size:12.5px;padding:5px 11px;border-radius:999px;text-decoration:none;white-space:nowrap;transition:all 0.2s ease;font-weight:{{ app()->getLocale() === $code ? '700' : '600' }};background:{{ app()->getLocale() === $code ? '#6b4423' : 'transparent' }};color:{{ app()->getLocale() === $code ? '#ffffff' : '#3a2614' }};"
+                       aria-label="{{ $name }}">
+                        {{ $name }}
+                    </a>
+                @endforeach
+            </div>
             <a href="tel:{{ config('settings.contact_tel') }}" class="header-call-btn" id="headerCallBtn" aria-label="Call {{ config('settings.contact', '+91 99257 90544') }}">
                 <span class="call-btn-icon" aria-hidden="true">
                     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
@@ -84,15 +94,23 @@
 
         <nav class="mobile-nav-body" aria-label="Mobile Navigation">
             <ul class="mobile-nav-list">
-                <li><a href="{{ url('/') }}" class="mobile-nav-link {{ request()->routeIs('home') || request()->is('/') ? 'active' : '' }}">Home</a></li>
-                <li><a href="{{ route('product') }}" class="mobile-nav-link {{ request()->routeIs('product') ? 'active' : '' }}">Products</a></li>
-                <li><a href="{{ url('/#about') }}" class="mobile-nav-link">About Us</a></li>
-                <li><a href="{{ url('/#process') }}" class="mobile-nav-link">Our Farm</a></li>
-                <li><a href="{{ url('/#blog') }}" class="mobile-nav-link">Blog</a></li>
-                <li><a href="{{ url('/#cta-contact') }}" class="mobile-nav-link">Contact</a></li>
+                <li><a href="{{ url('/') }}" class="mobile-nav-link {{ request()->routeIs('home') || request()->is('/') ? 'active' : '' }}">{{ __('front/common.nav_home') }}</a></li>
+                <li><a href="{{ route('product') }}" class="mobile-nav-link {{ request()->routeIs('product') ? 'active' : '' }}">{{ __('front/common.nav_products') }}</a></li>
+                <li><a href="{{ url('/#about') }}" class="mobile-nav-link">{{ __('front/common.nav_about') }}</a></li>
+                <li><a href="{{ url('/#process') }}" class="mobile-nav-link">{{ __('front/common.nav_farm') }}</a></li>
+                <li><a href="{{ url('/#blog') }}" class="mobile-nav-link">{{ __('front/common.nav_blog') }}</a></li>
+                <li><a href="{{ url('/#cta-contact') }}" class="mobile-nav-link">{{ __('front/common.nav_contact') }}</a></li>
             </ul>
 
             <div class="mobile-drawer-bottom">
+                <div class="mobile-lang-switcher" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+                    @foreach(config('localization.locale_names', ['en' => 'English', 'gu' => 'ગુજરાતી', 'hi' => 'हिन्दी']) as $code => $name)
+                        <a href="{{ request()->fullUrlWithQuery(['lang' => $code]) }}"
+                           style="font-size:13px;padding:5px 10px;border-radius:6px;text-decoration:none;font-weight:{{ app()->getLocale() === $code ? '700' : '500' }};border:1px solid {{ app()->getLocale() === $code ? 'currentColor' : 'rgba(0,0,0,0.2)' }};">
+                            {{ $name }}
+                        </a>
+                    @endforeach
+                </div>
                 <a href="tel:{{ config('settings.contact_tel', '+919925790544') }}" class="mobile-call-btn">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>

@@ -14,7 +14,7 @@
                     <img src="{{ asset('assets/img/logo.png') }}" alt="Krishna Gaushala Nagaldham - Pure By Nature" class="footer-logo-img" width="180" height="85" loading="lazy">
                 </a>
                 <p class="footer-brand-desc">
-                    Natural dairy and farm products for a healthier and happier life. Bringing purity from our farms to your family.
+                    {{ __('front/common.footer_desc') }}
                 </p>
                 <div class="footer-social-links" aria-label="Follow us on social media">
                     @if(config('settings.facebook'))
@@ -45,33 +45,33 @@
 
             <!-- Column 2: Quick Links -->
             <div class="footer-col footer-col-links">
-                <h3 class="footer-col-title">Quick Links</h3>
+                <h3 class="footer-col-title">{{ __('front/common.footer_quick_links') }}</h3>
                 <ul class="footer-nav-list">
-                    <li><a href="{{ url('/') }}" class="footer-link">Home</a></li>
-                    <li><a href="{{ route('product') }}" class="footer-link">Products</a></li>
-                    <li><a href="{{ url('/#about') }}" class="footer-link">About Us</a></li>
-                    <li><a href="{{ url('/#process') }}" class="footer-link">Our Farm</a></li>
-                    <li><a href="{{ url('/#blog') }}" class="footer-link">Blog</a></li>
-                    <li><a href="{{ url('/#cta-contact') }}" class="footer-link">Contact</a></li>
+                    <li><a href="{{ url('/') }}" class="footer-link">{{ __('front/common.nav_home') }}</a></li>
+                    <li><a href="{{ route('product') }}" class="footer-link">{{ __('front/common.nav_products') }}</a></li>
+                    <li><a href="{{ url('/#about') }}" class="footer-link">{{ __('front/common.nav_about') }}</a></li>
+                    <li><a href="{{ url('/#process') }}" class="footer-link">{{ __('front/common.nav_farm') }}</a></li>
+                    <li><a href="{{ url('/#blog') }}" class="footer-link">{{ __('front/common.nav_blog') }}</a></li>
+                    <li><a href="{{ url('/#cta-contact') }}" class="footer-link">{{ __('front/common.nav_contact') }}</a></li>
                 </ul>
             </div>
 
             <!-- Column 3: Our Products -->
             <div class="footer-col footer-col-links">
-                <h3 class="footer-col-title">Our Products</h3>
+                <h3 class="footer-col-title">{{ __('front/common.footer_our_products') }}</h3>
                 <ul class="footer-nav-list">
-                    <li><a href="{{ route('product') }}" class="footer-link">Gir Cow Ghee</a></li>
-                    <li><a href="{{ route('product') }}" class="footer-link">Traditional Sweets</a></li>
-                    <li><a href="{{ route('product') }}" class="footer-link">Colostrum Powder</a></li>
-                    <li><a href="{{ route('product') }}" class="footer-link">Cow Dung Products</a></li>
-                    <li><a href="{{ route('product') }}" class="footer-link">Combo Packages</a></li>
-                    <li><a href="{{ route('product') }}" class="footer-link">All Products</a></li>
+                    <li><a href="{{ route('product') }}" class="footer-link">{{ __('front/common.footer_prod_ghee') }}</a></li>
+                    <li><a href="{{ route('product') }}" class="footer-link">{{ __('front/common.footer_prod_sweets') }}</a></li>
+                    <li><a href="{{ route('product') }}" class="footer-link">{{ __('front/common.footer_prod_colostrum') }}</a></li>
+                    <li><a href="{{ route('product') }}" class="footer-link">{{ __('front/common.footer_prod_cow_dung') }}</a></li>
+                    <li><a href="{{ route('product') }}" class="footer-link">{{ __('front/common.footer_prod_combo') }}</a></li>
+                    <li><a href="{{ route('product') }}" class="footer-link">{{ __('front/common.footer_prod_all') }}</a></li>
                 </ul>
             </div>
 
             <!-- Column 4: Contact Us -->
             <div class="footer-col footer-col-contact">
-                <h3 class="footer-col-title">Contact Us</h3>
+                <h3 class="footer-col-title">{{ __('front/common.footer_contact_us') }}</h3>
                 <div class="footer-contact-list">
                     <!-- Address / Location -->
                     <div class="footer-contact-item">
@@ -118,12 +118,12 @@
                     </div>
 
                     <!-- Working Hours -->
-                    <div class="footer-contact-item">
+                    <!-- <div class="footer-contact-item">
                         <span class="contact-icon" aria-hidden="true">
                             <i class="fa-regular fa-clock"></i>
                         </span>
-                        <span class="contact-text">Mon - Sat: 9:00 AM - 6:00 PM</span>
-                    </div>
+                        <span class="contact-text">{{ __('front/common.footer_hours') }}</span>
+                    </div> -->
                 </div>
             </div>
         </div>
@@ -133,10 +133,10 @@
     <div class="footer-bottom-bar">
         <div class="footer-bottom-container">
             <p class="footer-copyright">
-                &copy; {{ date('Y') }} Nagaldham Farm. All Rights Reserved.
+                &copy; {{ date('Y') }} {{ __('front/common.footer_copyright') }}
             </p>
             <div class="footer-health-message">
-                <p class="footer-copyright">Nourishing your life with pure, farm-fresh goodness for a healthier tomorrow.</p>
+                <p class="footer-copyright">{{ __('front/common.footer_health_message') }}</p>
             </div>
         </div>
     </div>

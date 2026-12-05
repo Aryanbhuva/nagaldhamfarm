@@ -188,6 +188,9 @@
                             $pDesc = trans('front/products_data.products.' . $item['name'] . '.description') !== 'front/products_data.products.' . $item['name'] . '.description'
                                 ? trans('front/products_data.products.' . $item['name'] . '.description')
                                 : $item['description'];
+                            $pLongDesc = trans('front/products_data.products.' . $item['name'] . '.long_description') !== 'front/products_data.products.' . $item['name'] . '.long_description'
+                                ? trans('front/products_data.products.' . $item['name'] . '.long_description')
+                                : ($item['long_description'] ?? '');
                         @endphp
                         <div class="product-card" style="flex: 0 0 auto; width: calc(25% - 1.35rem); min-width: 260px;">
                             <div class="product-img-box">
@@ -197,7 +200,7 @@
                                 <h3 class="product-name">{{ $pName }}</h3>
                                 <p class="product-desc">{{ $pDesc }}</p>
                                 <div class="product-actions custom-product-actions">
-                                    <a href="#" class="btn-product-action custom-btn-view-more" data-name="{{ $pName }}" data-image="{{ asset($item['image']) }}" data-desc="{{ $pDesc }}" data-long-desc="{{ $item['long_description'] ?? '' }}">
+                                    <a href="#" class="btn-product-action custom-btn-view-more" data-name="{{ $pName }}" data-image="{{ asset($item['image']) }}" data-desc="{{ $pDesc }}" data-long-desc="{{ $pLongDesc }}">
                                         <span>{{ __('front/home.view_more') }}</span>
                                         <span class="btn-arrow" aria-hidden="true">
                                             <svg width="16" height="12" viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">

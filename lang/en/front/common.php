@@ -22,4 +22,6 @@ return [
     'footer_hours' => 'Mon – Sat: 8:00 AM – 7:00 PM',
     'footer_copyright' => 'Nagaldham Farm. All rights reserved.',
     'footer_health_message' => 'Nourishing your life with pure, farm-fresh goodness for a healthier tomorrow.',
+    'modal_badge' => 'Pure & Natural',
+    'modal_call_now' => 'Call Now',
 ];

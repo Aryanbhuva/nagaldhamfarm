@@ -13,7 +13,7 @@
                 <img src="" alt="Product Image" id="modalProductImage" class="modal-main-img">
             </div>
             <div class="premium-modal-info-col">
-                <span class="modal-badge">Pure & Natural</span>
+                <span class="modal-badge">{{ __('front/common.modal_badge') }}</span>
                 <h2 class="modal-product-name" id="modalProductName">Product Name</h2>
                 <p class="modal-short-desc" id="modalShortDesc">Short description goes here.</p>
                 <div class="modal-divider"></div>
@@ -25,10 +25,10 @@
                 
                 <div class="modal-actions">
                     <a href="tel:{{ config('settings.contact_tel', '+919925790544') }}" class="btn-modal-call">
-                        <i class="fa fa-phone"></i> Call Now
+                        <i class="fa fa-phone"></i> {{ __('front/common.modal_call_now') }}
                     </a>
                     <a href="https://wa.me/{{ config('settings.whatsapp_wa', '919925790544') }}" target="_blank" class="btn-modal-wa">
-                        <i class="fa-brands fa-whatsapp"></i> WhatsApp Us
+                        <i class="fa-brands fa-whatsapp"></i> {{ __('front/common.whatsapp_us') }}
                     </a>
                 </div>
             </div>

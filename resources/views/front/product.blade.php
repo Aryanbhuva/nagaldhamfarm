@@ -114,24 +114,24 @@
                 <!-- Product Type -->
                 <div class="sidebar-widget">
                     <h4 class="widget-title">{{ __('front/product.product_type_title') }}</h4>
-                    <ul class="checkbox-list">
+                    <ul class="checkbox-list" id="type-filters">
                         <li>
-                            <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span>{{ __('front/product.type_ghee') }}</label>
+                            <label class="checkbox-label"><input type="checkbox" value="ghee" class="filter-checkbox type-checkbox"><span class="checkmark"></span>{{ __('front/product.type_ghee') }}</label>
                         </li>
                         <li>
-                            <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span>{{ __('front/product.type_pooja') }}</label>
+                            <label class="checkbox-label"><input type="checkbox" value="pooja" class="filter-checkbox type-checkbox"><span class="checkmark"></span>{{ __('front/product.type_pooja') }}</label>
                         </li>
                         <li>
-                            <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span>{{ __('front/product.type_dairy') }}</label>
+                            <label class="checkbox-label"><input type="checkbox" value="dairy" class="filter-checkbox type-checkbox"><span class="checkmark"></span>{{ __('front/product.type_dairy') }}</label>
                         </li>
                         <li>
-                            <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span>{{ __('front/product.type_sweets') }}</label>
+                            <label class="checkbox-label"><input type="checkbox" value="sweets" class="filter-checkbox type-checkbox"><span class="checkmark"></span>{{ __('front/product.type_sweets') }}</label>
                         </li>
                         <li>
-                            <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span>{{ __('front/product.type_grains') }}</label>
+                            <label class="checkbox-label"><input type="checkbox" value="grains" class="filter-checkbox type-checkbox"><span class="checkmark"></span>{{ __('front/product.type_grains') }}</label>
                         </li>
                         <li>
-                            <label class="checkbox-label"><input type="checkbox"><span class="checkmark"></span>{{ __('front/product.type_oils') }}</label>
+                            <label class="checkbox-label"><input type="checkbox" value="oils" class="filter-checkbox type-checkbox"><span class="checkmark"></span>{{ __('front/product.type_oils') }}</label>
                         </li>
                     </ul>
                 </div>
@@ -160,6 +160,32 @@
                 </div>
 
                 <div class="products-grid" id="products-grid">
+                    @php
+                        $productTypeMap = [
+                            'Gir Cow A2 Ghee' => 'ghee,dairy',
+                            'Havan Kanda' => 'pooja',
+                            'Dhupbatti' => 'pooja',
+                            'Cow Dung' => 'dairy',
+                            'Colostrum Powder' => 'dairy',
+                            'Mohanthal' => 'sweets',
+                            'Cow Milk Mava' => 'dairy,sweets',
+                            'Mava Peda' => 'sweets',
+                            'Topra Pak' => 'sweets',
+                            'Peanut Pak' => 'sweets',
+                            'Sesame Chikki' => 'sweets',
+                            'Peanut Chikki' => 'sweets',
+                            'Besan Ladoo' => 'sweets',
+                            'Bansi Wheat' => 'grains',
+                            'Tukda Wheat' => 'grains',
+                            'Chana' => 'grains',
+                            'Chana Dal' => 'grains',
+                            'Moong' => 'grains',
+                            'Moong Dal' => 'grains',
+                            'Turmeric' => 'grains',
+                            'Groundnut Oil' => 'oils',
+                            'Sesame Oil' => 'oils',
+                        ];
+                    @endphp
                     @foreach($allProducts as $product)
                     @php
                         $pName = trans('front/products_data.products.' . $product['name'] . '.name') !== 'front/products_data.products.' . $product['name'] . '.name'
@@ -171,8 +197,12 @@
                         $pCat = trans('front/products_data.categories.' . $product['category']) !== 'front/products_data.categories.' . $product['category']
                             ? trans('front/products_data.categories.' . $product['category'])
                             : $product['category'];
+                        $pLongDesc = trans('front/products_data.products.' . $product['name'] . '.long_description') !== 'front/products_data.products.' . $product['name'] . '.long_description'
+                            ? trans('front/products_data.products.' . $product['name'] . '.long_description')
+                            : ($product['long_description'] ?? '');
+                        $pTypes = $productTypeMap[$product['name']] ?? '';
                     @endphp
-                    <div class="product-card" data-category="{{ $product['category'] }}">
+                    <div class="product-card" data-category="{{ $product['category'] }}" data-type="{{ $pTypes }}">
                         <div class="product-img-box">
                             <img src="{{ asset($product['image']) }}" alt="{{ $pName }}">
                         </div>
@@ -196,7 +226,7 @@
                                 </div> --}}
                             </div>
                             <div class="product-action-buttons">
-                                <a href="#" class="btn-view-more" data-name="{{ $pName }}" data-image="{{ asset($product['image']) }}" data-desc="{{ $pDesc }}" data-long-desc="{{ $product['long_description'] ?? '' }}">{{ __('front/product.view_more') }} <i class="fa fa-arrow-right"></i></a>
+                                <a href="#" class="btn-view-more" data-name="{{ $pName }}" data-image="{{ asset($product['image']) }}" data-desc="{{ $pDesc }}" data-long-desc="{{ $pLongDesc }}">{{ __('front/product.view_more') }} <i class="fa fa-arrow-right"></i></a>
                                 <a href="#" class="btn-action btn-call"><i class="fa fa-phone"></i></a>
                                 <a href="#" class="btn-action btn-wa"><i class="fa-brands fa-whatsapp"></i></a>
                             </div>
@@ -252,6 +282,7 @@
     document.addEventListener('DOMContentLoaded', function() {
         const searchInput = document.getElementById('product-search');
         const categoryCheckboxes = document.querySelectorAll('.category-checkbox');
+        const typeCheckboxes = document.querySelectorAll('.type-checkbox');
         const sortSelect = document.getElementById('product-sort');
         const productsGrid = document.getElementById('products-grid');
         const products = Array.from(document.querySelectorAll('.product-card'));
@@ -283,16 +314,21 @@
             const activeCategories = Array.from(categoryCheckboxes)
                 .filter(cb => cb.checked)
                 .map(cb => cb.value);
+            const activeTypes = Array.from(typeCheckboxes)
+                .filter(cb => cb.checked)
+                .map(cb => cb.value);
             
             // Filter
             let visibleProducts = products.filter(product => {
                 const productName = product.querySelector('.product-name').textContent.toLowerCase();
                 const productCategory = product.dataset.category;
+                const productTypes = (product.dataset.type || '').split(',').filter(Boolean);
                 
                 const matchesSearch = productName.includes(searchTerm);
                 const matchesCategory = activeCategories.length === 0 || activeCategories.includes(productCategory);
+                const matchesType = activeTypes.length === 0 || activeTypes.some(t => productTypes.includes(t));
                 
-                if (matchesSearch && matchesCategory) {
+                if (matchesSearch && matchesCategory && matchesType) {
                     product.style.display = 'block';
                     return true;
                 } else {
@@ -315,6 +351,7 @@
 
         searchInput.addEventListener('input', filterAndSortProducts);
         categoryCheckboxes.forEach(cb => cb.addEventListener('change', filterAndSortProducts));
+        typeCheckboxes.forEach(cb => cb.addEventListener('change', filterAndSortProducts));
         sortSelect.addEventListener('change', filterAndSortProducts);
     });
 </script>
